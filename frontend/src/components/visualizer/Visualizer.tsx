@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import { CodePanel } from "./CodePanel";
-import { Button } from "@/components/ui/Button";
 import { StepExplanation } from "./StepExplanation";
 import { VariablesPanel } from "./VariablesPanel";
 import { CheckAndOutput } from "./CheckAndOutput";
