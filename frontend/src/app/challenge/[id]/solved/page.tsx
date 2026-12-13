@@ -9,8 +9,7 @@ import { cn } from "@/lib/cn";
 import { calculateReward } from "@/lib/rewards";
 import { getMockChallenge } from "@/data/mock-challenges";
 import { findMapNode, mockUser } from "@/data/mock-game";
-
-const XP_PER_LEVEL = 200;
+import { getLevelInfo, XP_PER_LEVEL } from "@/lib/levels";
 
 interface SolvedPageProps {
   params: Promise<{ id: string }>;
@@ -29,8 +28,7 @@ export default async function SolvedPage({ params, searchParams }: SolvedPagePro
   const reward = calculateReward(challenge.xpReward, hintsUsed, challenge.hintCostPercent);
 
   const newXp = mockUser.xp + reward.xpEarned;
-  const level = Math.floor(newXp / XP_PER_LEVEL) + 1;
-  const xpIntoLevel = newXp % XP_PER_LEVEL;
+  const { level, xpIntoLevel } = getLevelInfo(newXp);
 
   // The next question on the map
   const location = findMapNode(id);
