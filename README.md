@@ -30,3 +30,9 @@ TechNova0-7
 ## Project Status
 
 Under Development
+## Backend: Python Execution Visualizer
+
+The `backend/` folder contains the FastAPI service that runs student code in an
+isolated Docker sandbox and returns a step-by-step execution trace for the
+visualizer. Setup and tests: [`backend/README.md`](backend/README.md).
+API and trace schema: [`backend/docs/VISUALIZER.md`](backend/docs/VISUALIZER.md).

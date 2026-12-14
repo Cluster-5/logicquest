@@ -1,0 +1,330 @@
+{
+  "request": {
+    "code": "def add(a, b):\n    result = a + b\n    return result\n\nprint(add(10, 20))\n",
+    "stdin": ""
+  },
+  "response": {
+    "schema_version": "1.0",
+    "success": true,
+    "status": "ok",
+    "language": "python",
+    "python_version": "3.12.3",
+    "total_steps": 5,
+    "truncated": false,
+    "output": "30\n",
+    "steps": [
+      {
+        "step": 1,
+        "line": 1,
+        "event": "line",
+        "frame_id": 0,
+        "function": "<module>",
+        "stack": [
+          {
+            "frame_id": 0,
+            "function": "<module>",
+            "line": 1,
+            "is_global": true,
+            "variables": [
+              {
+                "name": "add",
+                "value": {
+                  "type": "function",
+                  "repr": "add(a, b)"
+                }
+              }
+            ]
+          }
+        ],
+        "changes": [
+          {
+            "frame_id": 0,
+            "name": "add",
+            "kind": "created",
+            "after": {
+              "type": "function",
+              "repr": "add(a, b)"
+            }
+          }
+        ],
+        "output_length": 0,
+        "explanation": "Defining function add(a, b). Its body runs only when the function is called.",
+        "detail": {
+          "statement": "def"
+        }
+      },
+      {
+        "step": 2,
+        "line": 1,
+        "event": "call",
+        "frame_id": 1,
+        "function": "add",
+        "stack": [
+          {
+            "frame_id": 0,
+            "function": "<module>",
+            "line": 5,
+            "is_global": true,
+            "variables": [
+              {
+                "name": "add",
+                "value": {
+                  "type": "function",
+                  "repr": "add(a, b)"
+                }
+              }
+            ]
+          },
+          {
+            "frame_id": 1,
+            "function": "add",
+            "line": 1,
+            "is_global": false,
+            "parameters": [
+              "a",
+              "b"
+            ],
+            "variables": [
+              {
+                "name": "a",
+                "value": {
+                  "type": "int",
+                  "repr": "10"
+                }
+              },
+              {
+                "name": "b",
+                "value": {
+                  "type": "int",
+                  "repr": "20"
+                }
+              }
+            ]
+          }
+        ],
+        "changes": [
+          {
+            "frame_id": 1,
+            "name": "a",
+            "kind": "created",
+            "after": {
+              "type": "int",
+              "repr": "10"
+            }
+          },
+          {
+            "frame_id": 1,
+            "name": "b",
+            "kind": "created",
+            "after": {
+              "type": "int",
+              "repr": "20"
+            }
+          }
+        ],
+        "output_length": 0,
+        "explanation": "Calling add(a=10, b=20).",
+        "detail": {
+          "statement": "def",
+          "call": {
+            "function": "add",
+            "arguments": [
+              {
+                "name": "a",
+                "value": {
+                  "type": "int",
+                  "repr": "10"
+                }
+              },
+              {
+                "name": "b",
+                "value": {
+                  "type": "int",
+                  "repr": "20"
+                }
+              }
+            ],
+            "resumed": false
+          }
+        }
+      },
+      {
+        "step": 3,
+        "line": 2,
+        "event": "line",
+        "frame_id": 1,
+        "function": "add",
+        "stack": [
+          {
+            "frame_id": 0,
+            "function": "<module>",
+            "line": 5,
+            "is_global": true,
+            "variables": [
+              {
+                "name": "add",
+                "value": {
+                  "type": "function",
+                  "repr": "add(a, b)"
+                }
+              }
+            ]
+          },
+          {
+            "frame_id": 1,
+            "function": "add",
+            "line": 2,
+            "is_global": false,
+            "parameters": [
+              "a",
+              "b"
+            ],
+            "variables": [
+              {
+                "name": "a",
+                "value": {
+                  "type": "int",
+                  "repr": "10"
+                }
+              },
+              {
+                "name": "b",
+                "value": {
+                  "type": "int",
+                  "repr": "20"
+                }
+              },
+              {
+                "name": "result",
+                "value": {
+                  "type": "int",
+                  "repr": "30"
+                }
+              }
+            ]
+          }
+        ],
+        "changes": [
+          {
+            "frame_id": 1,
+            "name": "result",
+            "kind": "created",
+            "after": {
+              "type": "int",
+              "repr": "30"
+            }
+          }
+        ],
+        "output_length": 0,
+        "explanation": "result is created with value 30.",
+        "detail": {
+          "statement": "assign"
+        }
+      },
+      {
+        "step": 4,
+        "line": 3,
+        "event": "return",
+        "frame_id": 1,
+        "function": "add",
+        "stack": [
+          {
+            "frame_id": 0,
+            "function": "<module>",
+            "line": 5,
+            "is_global": true,
+            "variables": [
+              {
+                "name": "add",
+                "value": {
+                  "type": "function",
+                  "repr": "add(a, b)"
+                }
+              }
+            ]
+          },
+          {
+            "frame_id": 1,
+            "function": "add",
+            "line": 3,
+            "is_global": false,
+            "parameters": [
+              "a",
+              "b"
+            ],
+            "variables": [
+              {
+                "name": "a",
+                "value": {
+                  "type": "int",
+                  "repr": "10"
+                }
+              },
+              {
+                "name": "b",
+                "value": {
+                  "type": "int",
+                  "repr": "20"
+                }
+              },
+              {
+                "name": "result",
+                "value": {
+                  "type": "int",
+                  "repr": "30"
+                }
+              }
+            ]
+          }
+        ],
+        "changes": [],
+        "output_length": 0,
+        "explanation": "add returns 30.",
+        "detail": {
+          "statement": "return",
+          "return_value": {
+            "type": "int",
+            "repr": "30"
+          }
+        }
+      },
+      {
+        "step": 5,
+        "line": 5,
+        "event": "line",
+        "frame_id": 0,
+        "function": "<module>",
+        "stack": [
+          {
+            "frame_id": 0,
+            "function": "<module>",
+            "line": 5,
+            "is_global": true,
+            "variables": [
+              {
+                "name": "add",
+                "value": {
+                  "type": "function",
+                  "repr": "add(a, b)"
+                }
+              }
+            ]
+          }
+        ],
+        "changes": [],
+        "output_length": 3,
+        "explanation": "Prints \"30\".",
+        "detail": {
+          "statement": "expression"
+        }
+      }
+    ],
+    "limits": {
+      "max_steps": 2000,
+      "timeout_seconds": 5.0,
+      "max_output_chars": 20000,
+      "memory_mb": 256
+    },
+    "error": null
+  }
+}

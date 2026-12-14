@@ -1,0 +1,604 @@
+{
+  "request": {
+    "code": "nums = [1, 2, 3]\nfor i in range(4):\n    print(nums[i])\n",
+    "stdin": ""
+  },
+  "response": {
+    "schema_version": "1.0",
+    "success": false,
+    "status": "runtime_error",
+    "language": "python",
+    "python_version": "3.12.3",
+    "total_steps": 9,
+    "truncated": false,
+    "output": "1\n2\n3\n",
+    "steps": [
+      {
+        "step": 1,
+        "line": 1,
+        "event": "line",
+        "frame_id": 0,
+        "function": "<module>",
+        "stack": [
+          {
+            "frame_id": 0,
+            "function": "<module>",
+            "line": 1,
+            "is_global": true,
+            "variables": [
+              {
+                "name": "nums",
+                "value": {
+                  "type": "list",
+                  "repr": "[1, 2, 3]",
+                  "ref": 1,
+                  "length": 3,
+                  "items": [
+                    {
+                      "type": "int",
+                      "repr": "1"
+                    },
+                    {
+                      "type": "int",
+                      "repr": "2"
+                    },
+                    {
+                      "type": "int",
+                      "repr": "3"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ],
+        "changes": [
+          {
+            "frame_id": 0,
+            "name": "nums",
+            "kind": "created",
+            "after": {
+              "type": "list",
+              "repr": "[1, 2, 3]",
+              "ref": 1,
+              "length": 3,
+              "items": [
+                {
+                  "type": "int",
+                  "repr": "1"
+                },
+                {
+                  "type": "int",
+                  "repr": "2"
+                },
+                {
+                  "type": "int",
+                  "repr": "3"
+                }
+              ]
+            }
+          }
+        ],
+        "output_length": 0,
+        "explanation": "nums is created with value [1, 2, 3].",
+        "detail": {
+          "statement": "assign"
+        }
+      },
+      {
+        "step": 2,
+        "line": 2,
+        "event": "line",
+        "frame_id": 0,
+        "function": "<module>",
+        "stack": [
+          {
+            "frame_id": 0,
+            "function": "<module>",
+            "line": 2,
+            "is_global": true,
+            "variables": [
+              {
+                "name": "nums",
+                "value": {
+                  "type": "list",
+                  "repr": "[1, 2, 3]",
+                  "ref": 1,
+                  "length": 3,
+                  "items": [
+                    {
+                      "type": "int",
+                      "repr": "1"
+                    },
+                    {
+                      "type": "int",
+                      "repr": "2"
+                    },
+                    {
+                      "type": "int",
+                      "repr": "3"
+                    }
+                  ]
+                }
+              },
+              {
+                "name": "i",
+                "value": {
+                  "type": "int",
+                  "repr": "0"
+                }
+              }
+            ]
+          }
+        ],
+        "changes": [
+          {
+            "frame_id": 0,
+            "name": "i",
+            "kind": "created",
+            "after": {
+              "type": "int",
+              "repr": "0"
+            }
+          }
+        ],
+        "output_length": 0,
+        "explanation": "Next item from `range(4)`: i = 0 (iteration 1).",
+        "detail": {
+          "statement": "for",
+          "loop": {
+            "kind": "for",
+            "iteration": 1,
+            "continues": true
+          }
+        }
+      },
+      {
+        "step": 3,
+        "line": 3,
+        "event": "line",
+        "frame_id": 0,
+        "function": "<module>",
+        "stack": [
+          {
+            "frame_id": 0,
+            "function": "<module>",
+            "line": 3,
+            "is_global": true,
+            "variables": [
+              {
+                "name": "nums",
+                "value": {
+                  "type": "list",
+                  "repr": "[1, 2, 3]",
+                  "ref": 1,
+                  "length": 3,
+                  "items": [
+                    {
+                      "type": "int",
+                      "repr": "1"
+                    },
+                    {
+                      "type": "int",
+                      "repr": "2"
+                    },
+                    {
+                      "type": "int",
+                      "repr": "3"
+                    }
+                  ]
+                }
+              },
+              {
+                "name": "i",
+                "value": {
+                  "type": "int",
+                  "repr": "0"
+                }
+              }
+            ]
+          }
+        ],
+        "changes": [],
+        "output_length": 2,
+        "explanation": "Prints \"1\".",
+        "detail": {
+          "statement": "expression"
+        }
+      },
+      {
+        "step": 4,
+        "line": 2,
+        "event": "line",
+        "frame_id": 0,
+        "function": "<module>",
+        "stack": [
+          {
+            "frame_id": 0,
+            "function": "<module>",
+            "line": 2,
+            "is_global": true,
+            "variables": [
+              {
+                "name": "nums",
+                "value": {
+                  "type": "list",
+                  "repr": "[1, 2, 3]",
+                  "ref": 1,
+                  "length": 3,
+                  "items": [
+                    {
+                      "type": "int",
+                      "repr": "1"
+                    },
+                    {
+                      "type": "int",
+                      "repr": "2"
+                    },
+                    {
+                      "type": "int",
+                      "repr": "3"
+                    }
+                  ]
+                }
+              },
+              {
+                "name": "i",
+                "value": {
+                  "type": "int",
+                  "repr": "1"
+                }
+              }
+            ]
+          }
+        ],
+        "changes": [
+          {
+            "frame_id": 0,
+            "name": "i",
+            "kind": "updated",
+            "before": {
+              "type": "int",
+              "repr": "0"
+            },
+            "after": {
+              "type": "int",
+              "repr": "1"
+            }
+          }
+        ],
+        "output_length": 2,
+        "explanation": "Next item from `range(4)`: i = 1 (iteration 2).",
+        "detail": {
+          "statement": "for",
+          "loop": {
+            "kind": "for",
+            "iteration": 2,
+            "continues": true
+          }
+        }
+      },
+      {
+        "step": 5,
+        "line": 3,
+        "event": "line",
+        "frame_id": 0,
+        "function": "<module>",
+        "stack": [
+          {
+            "frame_id": 0,
+            "function": "<module>",
+            "line": 3,
+            "is_global": true,
+            "variables": [
+              {
+                "name": "nums",
+                "value": {
+                  "type": "list",
+                  "repr": "[1, 2, 3]",
+                  "ref": 1,
+                  "length": 3,
+                  "items": [
+                    {
+                      "type": "int",
+                      "repr": "1"
+                    },
+                    {
+                      "type": "int",
+                      "repr": "2"
+                    },
+                    {
+                      "type": "int",
+                      "repr": "3"
+                    }
+                  ]
+                }
+              },
+              {
+                "name": "i",
+                "value": {
+                  "type": "int",
+                  "repr": "1"
+                }
+              }
+            ]
+          }
+        ],
+        "changes": [],
+        "output_length": 4,
+        "explanation": "Prints \"2\".",
+        "detail": {
+          "statement": "expression"
+        }
+      },
+      {
+        "step": 6,
+        "line": 2,
+        "event": "line",
+        "frame_id": 0,
+        "function": "<module>",
+        "stack": [
+          {
+            "frame_id": 0,
+            "function": "<module>",
+            "line": 2,
+            "is_global": true,
+            "variables": [
+              {
+                "name": "nums",
+                "value": {
+                  "type": "list",
+                  "repr": "[1, 2, 3]",
+                  "ref": 1,
+                  "length": 3,
+                  "items": [
+                    {
+                      "type": "int",
+                      "repr": "1"
+                    },
+                    {
+                      "type": "int",
+                      "repr": "2"
+                    },
+                    {
+                      "type": "int",
+                      "repr": "3"
+                    }
+                  ]
+                }
+              },
+              {
+                "name": "i",
+                "value": {
+                  "type": "int",
+                  "repr": "2"
+                }
+              }
+            ]
+          }
+        ],
+        "changes": [
+          {
+            "frame_id": 0,
+            "name": "i",
+            "kind": "updated",
+            "before": {
+              "type": "int",
+              "repr": "1"
+            },
+            "after": {
+              "type": "int",
+              "repr": "2"
+            }
+          }
+        ],
+        "output_length": 4,
+        "explanation": "Next item from `range(4)`: i = 2 (iteration 3).",
+        "detail": {
+          "statement": "for",
+          "loop": {
+            "kind": "for",
+            "iteration": 3,
+            "continues": true
+          }
+        }
+      },
+      {
+        "step": 7,
+        "line": 3,
+        "event": "line",
+        "frame_id": 0,
+        "function": "<module>",
+        "stack": [
+          {
+            "frame_id": 0,
+            "function": "<module>",
+            "line": 3,
+            "is_global": true,
+            "variables": [
+              {
+                "name": "nums",
+                "value": {
+                  "type": "list",
+                  "repr": "[1, 2, 3]",
+                  "ref": 1,
+                  "length": 3,
+                  "items": [
+                    {
+                      "type": "int",
+                      "repr": "1"
+                    },
+                    {
+                      "type": "int",
+                      "repr": "2"
+                    },
+                    {
+                      "type": "int",
+                      "repr": "3"
+                    }
+                  ]
+                }
+              },
+              {
+                "name": "i",
+                "value": {
+                  "type": "int",
+                  "repr": "2"
+                }
+              }
+            ]
+          }
+        ],
+        "changes": [],
+        "output_length": 6,
+        "explanation": "Prints \"3\".",
+        "detail": {
+          "statement": "expression"
+        }
+      },
+      {
+        "step": 8,
+        "line": 2,
+        "event": "line",
+        "frame_id": 0,
+        "function": "<module>",
+        "stack": [
+          {
+            "frame_id": 0,
+            "function": "<module>",
+            "line": 2,
+            "is_global": true,
+            "variables": [
+              {
+                "name": "nums",
+                "value": {
+                  "type": "list",
+                  "repr": "[1, 2, 3]",
+                  "ref": 1,
+                  "length": 3,
+                  "items": [
+                    {
+                      "type": "int",
+                      "repr": "1"
+                    },
+                    {
+                      "type": "int",
+                      "repr": "2"
+                    },
+                    {
+                      "type": "int",
+                      "repr": "3"
+                    }
+                  ]
+                }
+              },
+              {
+                "name": "i",
+                "value": {
+                  "type": "int",
+                  "repr": "3"
+                }
+              }
+            ]
+          }
+        ],
+        "changes": [
+          {
+            "frame_id": 0,
+            "name": "i",
+            "kind": "updated",
+            "before": {
+              "type": "int",
+              "repr": "2"
+            },
+            "after": {
+              "type": "int",
+              "repr": "3"
+            }
+          }
+        ],
+        "output_length": 6,
+        "explanation": "Next item from `range(4)`: i = 3 (iteration 4).",
+        "detail": {
+          "statement": "for",
+          "loop": {
+            "kind": "for",
+            "iteration": 4,
+            "continues": true
+          }
+        }
+      },
+      {
+        "step": 9,
+        "line": 3,
+        "event": "exception",
+        "frame_id": 0,
+        "function": "<module>",
+        "stack": [
+          {
+            "frame_id": 0,
+            "function": "<module>",
+            "line": 3,
+            "is_global": true,
+            "variables": [
+              {
+                "name": "nums",
+                "value": {
+                  "type": "list",
+                  "repr": "[1, 2, 3]",
+                  "ref": 1,
+                  "length": 3,
+                  "items": [
+                    {
+                      "type": "int",
+                      "repr": "1"
+                    },
+                    {
+                      "type": "int",
+                      "repr": "2"
+                    },
+                    {
+                      "type": "int",
+                      "repr": "3"
+                    }
+                  ]
+                }
+              },
+              {
+                "name": "i",
+                "value": {
+                  "type": "int",
+                  "repr": "3"
+                }
+              }
+            ]
+          }
+        ],
+        "changes": [],
+        "output_length": 6,
+        "explanation": "IndexError on line 3: list index out of range",
+        "detail": {
+          "statement": "expression",
+          "exception": {
+            "type": "IndexError",
+            "message": "list index out of range"
+          }
+        }
+      }
+    ],
+    "error": {
+      "kind": "runtime",
+      "type": "IndexError",
+      "message": "list index out of range",
+      "line": 3,
+      "step": 9,
+      "hint": "An index is outside the sequence. Valid indexes go from 0 to len(...) - 1."
+    },
+    "limits": {
+      "max_steps": 2000,
+      "timeout_seconds": 5.0,
+      "max_output_chars": 20000,
+      "memory_mb": 256
+    }
+  }
+}

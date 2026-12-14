@@ -1,0 +1,926 @@
+{
+  "request": {
+    "code": "n = int(input())\nrev = 0\nwhile n > 0:\n    digit = n % 10\n    rev = rev * 10 + digit\n    n = n // 10\n\nif rev == n:\n    print(\"Palindrome\")\nelse:\n    print(\"Not Palindrome\")\n",
+    "stdin": "121"
+  },
+  "response": {
+    "schema_version": "1.0",
+    "success": true,
+    "status": "ok",
+    "language": "python",
+    "python_version": "3.12.3",
+    "total_steps": 17,
+    "truncated": false,
+    "output": "Not Palindrome\n",
+    "steps": [
+      {
+        "step": 1,
+        "line": 1,
+        "event": "line",
+        "frame_id": 0,
+        "function": "<module>",
+        "stack": [
+          {
+            "frame_id": 0,
+            "function": "<module>",
+            "line": 1,
+            "is_global": true,
+            "variables": [
+              {
+                "name": "n",
+                "value": {
+                  "type": "int",
+                  "repr": "121"
+                }
+              }
+            ]
+          }
+        ],
+        "changes": [
+          {
+            "frame_id": 0,
+            "name": "n",
+            "kind": "created",
+            "after": {
+              "type": "int",
+              "repr": "121"
+            }
+          }
+        ],
+        "output_length": 0,
+        "explanation": "n is created with value 121.",
+        "detail": {
+          "statement": "assign"
+        }
+      },
+      {
+        "step": 2,
+        "line": 2,
+        "event": "line",
+        "frame_id": 0,
+        "function": "<module>",
+        "stack": [
+          {
+            "frame_id": 0,
+            "function": "<module>",
+            "line": 2,
+            "is_global": true,
+            "variables": [
+              {
+                "name": "n",
+                "value": {
+                  "type": "int",
+                  "repr": "121"
+                }
+              },
+              {
+                "name": "rev",
+                "value": {
+                  "type": "int",
+                  "repr": "0"
+                }
+              }
+            ]
+          }
+        ],
+        "changes": [
+          {
+            "frame_id": 0,
+            "name": "rev",
+            "kind": "created",
+            "after": {
+              "type": "int",
+              "repr": "0"
+            }
+          }
+        ],
+        "output_length": 0,
+        "explanation": "rev is created with value 0.",
+        "detail": {
+          "statement": "assign"
+        }
+      },
+      {
+        "step": 3,
+        "line": 3,
+        "event": "line",
+        "frame_id": 0,
+        "function": "<module>",
+        "stack": [
+          {
+            "frame_id": 0,
+            "function": "<module>",
+            "line": 3,
+            "is_global": true,
+            "variables": [
+              {
+                "name": "n",
+                "value": {
+                  "type": "int",
+                  "repr": "121"
+                }
+              },
+              {
+                "name": "rev",
+                "value": {
+                  "type": "int",
+                  "repr": "0"
+                }
+              }
+            ]
+          }
+        ],
+        "changes": [],
+        "output_length": 0,
+        "explanation": "Checking while condition `n > 0`: it is True, so the loop body runs (iteration 1).",
+        "detail": {
+          "statement": "while",
+          "condition": {
+            "source": "n > 0",
+            "result": true
+          },
+          "loop": {
+            "kind": "while",
+            "iteration": 1,
+            "continues": true
+          }
+        }
+      },
+      {
+        "step": 4,
+        "line": 4,
+        "event": "line",
+        "frame_id": 0,
+        "function": "<module>",
+        "stack": [
+          {
+            "frame_id": 0,
+            "function": "<module>",
+            "line": 4,
+            "is_global": true,
+            "variables": [
+              {
+                "name": "n",
+                "value": {
+                  "type": "int",
+                  "repr": "121"
+                }
+              },
+              {
+                "name": "rev",
+                "value": {
+                  "type": "int",
+                  "repr": "0"
+                }
+              },
+              {
+                "name": "digit",
+                "value": {
+                  "type": "int",
+                  "repr": "1"
+                }
+              }
+            ]
+          }
+        ],
+        "changes": [
+          {
+            "frame_id": 0,
+            "name": "digit",
+            "kind": "created",
+            "after": {
+              "type": "int",
+              "repr": "1"
+            }
+          }
+        ],
+        "output_length": 0,
+        "explanation": "digit is created with value 1.",
+        "detail": {
+          "statement": "assign"
+        }
+      },
+      {
+        "step": 5,
+        "line": 5,
+        "event": "line",
+        "frame_id": 0,
+        "function": "<module>",
+        "stack": [
+          {
+            "frame_id": 0,
+            "function": "<module>",
+            "line": 5,
+            "is_global": true,
+            "variables": [
+              {
+                "name": "n",
+                "value": {
+                  "type": "int",
+                  "repr": "121"
+                }
+              },
+              {
+                "name": "rev",
+                "value": {
+                  "type": "int",
+                  "repr": "1"
+                }
+              },
+              {
+                "name": "digit",
+                "value": {
+                  "type": "int",
+                  "repr": "1"
+                }
+              }
+            ]
+          }
+        ],
+        "changes": [
+          {
+            "frame_id": 0,
+            "name": "rev",
+            "kind": "updated",
+            "before": {
+              "type": "int",
+              "repr": "0"
+            },
+            "after": {
+              "type": "int",
+              "repr": "1"
+            }
+          }
+        ],
+        "output_length": 0,
+        "explanation": "rev changes from 0 to 1.",
+        "detail": {
+          "statement": "assign"
+        }
+      },
+      {
+        "step": 6,
+        "line": 6,
+        "event": "line",
+        "frame_id": 0,
+        "function": "<module>",
+        "stack": [
+          {
+            "frame_id": 0,
+            "function": "<module>",
+            "line": 6,
+            "is_global": true,
+            "variables": [
+              {
+                "name": "n",
+                "value": {
+                  "type": "int",
+                  "repr": "12"
+                }
+              },
+              {
+                "name": "rev",
+                "value": {
+                  "type": "int",
+                  "repr": "1"
+                }
+              },
+              {
+                "name": "digit",
+                "value": {
+                  "type": "int",
+                  "repr": "1"
+                }
+              }
+            ]
+          }
+        ],
+        "changes": [
+          {
+            "frame_id": 0,
+            "name": "n",
+            "kind": "updated",
+            "before": {
+              "type": "int",
+              "repr": "121"
+            },
+            "after": {
+              "type": "int",
+              "repr": "12"
+            }
+          }
+        ],
+        "output_length": 0,
+        "explanation": "n changes from 121 to 12.",
+        "detail": {
+          "statement": "assign"
+        }
+      },
+      {
+        "step": 7,
+        "line": 3,
+        "event": "line",
+        "frame_id": 0,
+        "function": "<module>",
+        "stack": [
+          {
+            "frame_id": 0,
+            "function": "<module>",
+            "line": 3,
+            "is_global": true,
+            "variables": [
+              {
+                "name": "n",
+                "value": {
+                  "type": "int",
+                  "repr": "12"
+                }
+              },
+              {
+                "name": "rev",
+                "value": {
+                  "type": "int",
+                  "repr": "1"
+                }
+              },
+              {
+                "name": "digit",
+                "value": {
+                  "type": "int",
+                  "repr": "1"
+                }
+              }
+            ]
+          }
+        ],
+        "changes": [],
+        "output_length": 0,
+        "explanation": "Checking while condition `n > 0`: it is True, so the loop body runs (iteration 2).",
+        "detail": {
+          "statement": "while",
+          "condition": {
+            "source": "n > 0",
+            "result": true
+          },
+          "loop": {
+            "kind": "while",
+            "iteration": 2,
+            "continues": true
+          }
+        }
+      },
+      {
+        "step": 8,
+        "line": 4,
+        "event": "line",
+        "frame_id": 0,
+        "function": "<module>",
+        "stack": [
+          {
+            "frame_id": 0,
+            "function": "<module>",
+            "line": 4,
+            "is_global": true,
+            "variables": [
+              {
+                "name": "n",
+                "value": {
+                  "type": "int",
+                  "repr": "12"
+                }
+              },
+              {
+                "name": "rev",
+                "value": {
+                  "type": "int",
+                  "repr": "1"
+                }
+              },
+              {
+                "name": "digit",
+                "value": {
+                  "type": "int",
+                  "repr": "2"
+                }
+              }
+            ]
+          }
+        ],
+        "changes": [
+          {
+            "frame_id": 0,
+            "name": "digit",
+            "kind": "updated",
+            "before": {
+              "type": "int",
+              "repr": "1"
+            },
+            "after": {
+              "type": "int",
+              "repr": "2"
+            }
+          }
+        ],
+        "output_length": 0,
+        "explanation": "digit changes from 1 to 2.",
+        "detail": {
+          "statement": "assign"
+        }
+      },
+      {
+        "step": 9,
+        "line": 5,
+        "event": "line",
+        "frame_id": 0,
+        "function": "<module>",
+        "stack": [
+          {
+            "frame_id": 0,
+            "function": "<module>",
+            "line": 5,
+            "is_global": true,
+            "variables": [
+              {
+                "name": "n",
+                "value": {
+                  "type": "int",
+                  "repr": "12"
+                }
+              },
+              {
+                "name": "rev",
+                "value": {
+                  "type": "int",
+                  "repr": "12"
+                }
+              },
+              {
+                "name": "digit",
+                "value": {
+                  "type": "int",
+                  "repr": "2"
+                }
+              }
+            ]
+          }
+        ],
+        "changes": [
+          {
+            "frame_id": 0,
+            "name": "rev",
+            "kind": "updated",
+            "before": {
+              "type": "int",
+              "repr": "1"
+            },
+            "after": {
+              "type": "int",
+              "repr": "12"
+            }
+          }
+        ],
+        "output_length": 0,
+        "explanation": "rev changes from 1 to 12.",
+        "detail": {
+          "statement": "assign"
+        }
+      },
+      {
+        "step": 10,
+        "line": 6,
+        "event": "line",
+        "frame_id": 0,
+        "function": "<module>",
+        "stack": [
+          {
+            "frame_id": 0,
+            "function": "<module>",
+            "line": 6,
+            "is_global": true,
+            "variables": [
+              {
+                "name": "n",
+                "value": {
+                  "type": "int",
+                  "repr": "1"
+                }
+              },
+              {
+                "name": "rev",
+                "value": {
+                  "type": "int",
+                  "repr": "12"
+                }
+              },
+              {
+                "name": "digit",
+                "value": {
+                  "type": "int",
+                  "repr": "2"
+                }
+              }
+            ]
+          }
+        ],
+        "changes": [
+          {
+            "frame_id": 0,
+            "name": "n",
+            "kind": "updated",
+            "before": {
+              "type": "int",
+              "repr": "12"
+            },
+            "after": {
+              "type": "int",
+              "repr": "1"
+            }
+          }
+        ],
+        "output_length": 0,
+        "explanation": "n changes from 12 to 1.",
+        "detail": {
+          "statement": "assign"
+        }
+      },
+      {
+        "step": 11,
+        "line": 3,
+        "event": "line",
+        "frame_id": 0,
+        "function": "<module>",
+        "stack": [
+          {
+            "frame_id": 0,
+            "function": "<module>",
+            "line": 3,
+            "is_global": true,
+            "variables": [
+              {
+                "name": "n",
+                "value": {
+                  "type": "int",
+                  "repr": "1"
+                }
+              },
+              {
+                "name": "rev",
+                "value": {
+                  "type": "int",
+                  "repr": "12"
+                }
+              },
+              {
+                "name": "digit",
+                "value": {
+                  "type": "int",
+                  "repr": "2"
+                }
+              }
+            ]
+          }
+        ],
+        "changes": [],
+        "output_length": 0,
+        "explanation": "Checking while condition `n > 0`: it is True, so the loop body runs (iteration 3).",
+        "detail": {
+          "statement": "while",
+          "condition": {
+            "source": "n > 0",
+            "result": true
+          },
+          "loop": {
+            "kind": "while",
+            "iteration": 3,
+            "continues": true
+          }
+        }
+      },
+      {
+        "step": 12,
+        "line": 4,
+        "event": "line",
+        "frame_id": 0,
+        "function": "<module>",
+        "stack": [
+          {
+            "frame_id": 0,
+            "function": "<module>",
+            "line": 4,
+            "is_global": true,
+            "variables": [
+              {
+                "name": "n",
+                "value": {
+                  "type": "int",
+                  "repr": "1"
+                }
+              },
+              {
+                "name": "rev",
+                "value": {
+                  "type": "int",
+                  "repr": "12"
+                }
+              },
+              {
+                "name": "digit",
+                "value": {
+                  "type": "int",
+                  "repr": "1"
+                }
+              }
+            ]
+          }
+        ],
+        "changes": [
+          {
+            "frame_id": 0,
+            "name": "digit",
+            "kind": "updated",
+            "before": {
+              "type": "int",
+              "repr": "2"
+            },
+            "after": {
+              "type": "int",
+              "repr": "1"
+            }
+          }
+        ],
+        "output_length": 0,
+        "explanation": "digit changes from 2 to 1.",
+        "detail": {
+          "statement": "assign"
+        }
+      },
+      {
+        "step": 13,
+        "line": 5,
+        "event": "line",
+        "frame_id": 0,
+        "function": "<module>",
+        "stack": [
+          {
+            "frame_id": 0,
+            "function": "<module>",
+            "line": 5,
+            "is_global": true,
+            "variables": [
+              {
+                "name": "n",
+                "value": {
+                  "type": "int",
+                  "repr": "1"
+                }
+              },
+              {
+                "name": "rev",
+                "value": {
+                  "type": "int",
+                  "repr": "121"
+                }
+              },
+              {
+                "name": "digit",
+                "value": {
+                  "type": "int",
+                  "repr": "1"
+                }
+              }
+            ]
+          }
+        ],
+        "changes": [
+          {
+            "frame_id": 0,
+            "name": "rev",
+            "kind": "updated",
+            "before": {
+              "type": "int",
+              "repr": "12"
+            },
+            "after": {
+              "type": "int",
+              "repr": "121"
+            }
+          }
+        ],
+        "output_length": 0,
+        "explanation": "rev changes from 12 to 121.",
+        "detail": {
+          "statement": "assign"
+        }
+      },
+      {
+        "step": 14,
+        "line": 6,
+        "event": "line",
+        "frame_id": 0,
+        "function": "<module>",
+        "stack": [
+          {
+            "frame_id": 0,
+            "function": "<module>",
+            "line": 6,
+            "is_global": true,
+            "variables": [
+              {
+                "name": "n",
+                "value": {
+                  "type": "int",
+                  "repr": "0"
+                }
+              },
+              {
+                "name": "rev",
+                "value": {
+                  "type": "int",
+                  "repr": "121"
+                }
+              },
+              {
+                "name": "digit",
+                "value": {
+                  "type": "int",
+                  "repr": "1"
+                }
+              }
+            ]
+          }
+        ],
+        "changes": [
+          {
+            "frame_id": 0,
+            "name": "n",
+            "kind": "updated",
+            "before": {
+              "type": "int",
+              "repr": "1"
+            },
+            "after": {
+              "type": "int",
+              "repr": "0"
+            }
+          }
+        ],
+        "output_length": 0,
+        "explanation": "n changes from 1 to 0.",
+        "detail": {
+          "statement": "assign"
+        }
+      },
+      {
+        "step": 15,
+        "line": 3,
+        "event": "line",
+        "frame_id": 0,
+        "function": "<module>",
+        "stack": [
+          {
+            "frame_id": 0,
+            "function": "<module>",
+            "line": 3,
+            "is_global": true,
+            "variables": [
+              {
+                "name": "n",
+                "value": {
+                  "type": "int",
+                  "repr": "0"
+                }
+              },
+              {
+                "name": "rev",
+                "value": {
+                  "type": "int",
+                  "repr": "121"
+                }
+              },
+              {
+                "name": "digit",
+                "value": {
+                  "type": "int",
+                  "repr": "1"
+                }
+              }
+            ]
+          }
+        ],
+        "changes": [],
+        "output_length": 0,
+        "explanation": "Checking while condition `n > 0`: it is False, so the while loop ends.",
+        "detail": {
+          "statement": "while",
+          "condition": {
+            "source": "n > 0",
+            "result": false
+          },
+          "loop": {
+            "kind": "while",
+            "continues": false
+          }
+        }
+      },
+      {
+        "step": 16,
+        "line": 8,
+        "event": "line",
+        "frame_id": 0,
+        "function": "<module>",
+        "stack": [
+          {
+            "frame_id": 0,
+            "function": "<module>",
+            "line": 8,
+            "is_global": true,
+            "variables": [
+              {
+                "name": "n",
+                "value": {
+                  "type": "int",
+                  "repr": "0"
+                }
+              },
+              {
+                "name": "rev",
+                "value": {
+                  "type": "int",
+                  "repr": "121"
+                }
+              },
+              {
+                "name": "digit",
+                "value": {
+                  "type": "int",
+                  "repr": "1"
+                }
+              }
+            ]
+          }
+        ],
+        "changes": [],
+        "output_length": 0,
+        "explanation": "Checking if condition `rev == n`: it is False, so Python moves on to the else part.",
+        "detail": {
+          "statement": "if",
+          "condition": {
+            "source": "rev == n",
+            "result": false
+          }
+        }
+      },
+      {
+        "step": 17,
+        "line": 11,
+        "event": "line",
+        "frame_id": 0,
+        "function": "<module>",
+        "stack": [
+          {
+            "frame_id": 0,
+            "function": "<module>",
+            "line": 11,
+            "is_global": true,
+            "variables": [
+              {
+                "name": "n",
+                "value": {
+                  "type": "int",
+                  "repr": "0"
+                }
+              },
+              {
+                "name": "rev",
+                "value": {
+                  "type": "int",
+                  "repr": "121"
+                }
+              },
+              {
+                "name": "digit",
+                "value": {
+                  "type": "int",
+                  "repr": "1"
+                }
+              }
+            ]
+          }
+        ],
+        "changes": [],
+        "output_length": 15,
+        "explanation": "Prints \"Not Palindrome\".",
+        "detail": {
+          "statement": "expression"
+        }
+      }
+    ],
+    "limits": {
+      "max_steps": 2000,
+      "timeout_seconds": 5.0,
+      "max_output_chars": 20000,
+      "memory_mb": 256
+    },
+    "error": null
+  }
+}
