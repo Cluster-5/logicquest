@@ -1,4 +1,4 @@
-import type { Challenge, SubmissionResult } from "@/types/challenge";
+import type { Challenge, RunResult, SubmissionResult } from "@/types/challenge";
 
 export const mockChallenges: Challenge[] = [
   {
@@ -53,4 +53,23 @@ export const mockPassingResult: SubmissionResult = {
 // Find one challenge by its id (undefined if it doesn't exist)
 export function getMockChallenge(id: string): Challenge | undefined {
   return mockChallenges.find((c) => c.id === id);
+}
+
+// TEMPORARY: pretends to run Python until the Execution Engine exists
+export function mockRun(code: string, input: string): RunResult {
+  if (input.trim() === "") {
+    return {
+      stdout: "",
+      stderr: "ValueError: invalid literal for int() with base 10: ''",
+      isSample: true,
+    };
+  }
+
+  const digits = input.trim();
+  const reallyPalindrome = digits === digits.split("").reverse().join("");
+  const looksFixed = code.includes("original");
+
+  // The buggy code always prints "Not Palindrome"; the fixed code gets it right
+  const answer = looksFixed && reallyPalindrome ? "Palindrome" : "Not Palindrome";
+  return { stdout: answer, stderr: "", isSample: true };
 }

@@ -36,3 +36,10 @@ export interface SubmissionResult {
   challengeId: string;
   results: TestResult[];
 }
+
+// The result of pressing Run once
+export interface RunResult {
+  stdout: string;    // what print() wrote
+  stderr: string;    // error messages, empty if none
+  isSample: boolean; // true while the output is faked (no engine yet)
+}
