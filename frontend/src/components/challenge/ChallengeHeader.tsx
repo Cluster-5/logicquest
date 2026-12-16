@@ -6,15 +6,16 @@ import type { User } from "@/types/game";
 interface ChallengeHeaderProps {
   breadcrumb: string;
   user: User;
+  back: { href: string; label: string };
 }
 
-export function ChallengeHeader({ breadcrumb, user }: ChallengeHeaderProps) {
+export function ChallengeHeader({ breadcrumb, user, back }: ChallengeHeaderProps) {
   return (
     <header className="sticky top-0 z-20 h-16 border-b-2 border-ink bg-paper">
       <div className="flex h-full items-center justify-between gap-2 px-3 md:px-8">
         <div className="flex items-center gap-3">
-          <Link href="/map" className={buttonClasses("white", "px-3 py-1.5 text-sm")}>
-            ← Map
+          <Link href={back.href} className={buttonClasses("white", "px-3 py-1.5 text-sm")}>
+            ← {back.label}
           </Link>
           <span className="hidden font-bold tracking-tight sm:inline">LOGICQUEST</span>
         </div>

@@ -62,7 +62,7 @@ export default function DashboardPage() {
       {/* Continue + world progress */}
       <div className="grid gap-6 lg:grid-cols-2 lg:items-start">
         {current ? (
-          <CurrentQuestionCard node={current} total={level.nodes.length} />
+          <CurrentQuestionCard node={current} total={level.nodes.length} from="dashboard" />
         ) : (
           <Card>
             <p className="text-xl font-bold">All caught up!</p>

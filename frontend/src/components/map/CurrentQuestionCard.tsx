@@ -7,9 +7,10 @@ import type { MapNode } from "@/types/game";
 interface CurrentQuestionCardProps {
   node: MapNode;
   total: number;
+  from?: string;
 }
 
-export function CurrentQuestionCard({ node, total }: CurrentQuestionCardProps) {
+export function CurrentQuestionCard({ node, total, from }: CurrentQuestionCardProps) {
   return (
     <Card>
       <div className="flex gap-2">
@@ -21,7 +22,7 @@ export function CurrentQuestionCard({ node, total }: CurrentQuestionCardProps) {
       <p className="mt-4 text-xs font-bold uppercase tracking-wide">Up next</p>
       <h2 className="text-2xl font-bold">{node.title}</h2>
       <Link
-        href={`/challenge/${node.challengeId}`}
+        href={from ? `/challenge/${node.challengeId}?from=${from}` : `/challenge/${node.challengeId}`}
         className={buttonClasses("pink", "mt-4 w-full")}
       >
         Start challenge →

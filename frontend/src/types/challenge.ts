@@ -43,3 +43,15 @@ export interface RunResult {
   stderr: string;    // error messages, empty if none
   isSample: boolean; // true while the output is faked (no engine yet)
 }
+
+export type Difficulty = "easy" | "medium" | "hard";
+
+// A short version of a challenge, for lists (no description, code or hints)
+export interface ChallengeSummary {
+  id: string;
+  title: string;
+  topic: string;
+  difficulty: Difficulty;
+  xpReward: number;
+  solved: boolean;
+}

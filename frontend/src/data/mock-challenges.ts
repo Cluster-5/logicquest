@@ -1,4 +1,4 @@
-import type { Challenge, RunResult, SubmissionResult } from "@/types/challenge";
+import type { Challenge, ChallengeSummary, RunResult, SubmissionResult } from "@/types/challenge";
 
 export const mockChallenges: Challenge[] = [
   {
@@ -73,3 +73,14 @@ export function mockRun(code: string, input: string): RunResult {
   const answer = looksFixed && reallyPalindrome ? "Palindrome" : "Not Palindrome";
   return { stdout: answer, stderr: "", isSample: true };
 }
+
+export const mockPracticeList: ChallengeSummary[] = [
+  { id: "count-down", title: "Count Down", topic: "loops", difficulty: "easy", xpReward: 10, solved: true },
+  { id: "sum-to-n", title: "Sum 1 to N", topic: "loops", difficulty: "easy", xpReward: 10, solved: true },
+  { id: "palindrome", title: "Palindrome Number", topic: "loops", difficulty: "medium", xpReward: 15, solved: false },
+  { id: "even-odd", title: "Even or Odd", topic: "conditions", difficulty: "easy", xpReward: 10, solved: true },
+  { id: "leap-year", title: "Leap Year", topic: "conditions", difficulty: "medium", xpReward: 15, solved: false },
+  { id: "vowel-count", title: "Count the Vowels", topic: "strings", difficulty: "easy", xpReward: 10, solved: false },
+  { id: "fizzbuzz", title: "FizzBuzz", topic: "loops", difficulty: "medium", xpReward: 20, solved: false },
+  { id: "armstrong", title: "Armstrong Number", topic: "loops", difficulty: "hard", xpReward: 25, solved: false },
+];
