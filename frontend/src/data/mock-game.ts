@@ -1,4 +1,4 @@
-import type { User, World } from "@/types/game";
+import type { Achievement, User, World } from "@/types/game";
 
 export const mockUser: User = {
   id: "u1",
@@ -45,3 +45,14 @@ export function findMapNode(challengeId: string) {
   }
   return undefined;
 }
+
+export const mockAchievements: Achievement[] = [
+  { id: "first-steps", name: "First Steps", description: "Solve your first challenge", earnedOn: "2026-12-01" },
+  { id: "loop-learner", name: "Loop Learner", description: "Finish 2 loop challenges", earnedOn: "2026-12-05" },
+  { id: "bug-hunter", name: "Bug Hunter", description: "Fix a failed submission", earnedOn: "2026-12-07" },
+  { id: "no-hints", name: "Solo Solver", description: "Solve 5 challenges without hints" },
+  { id: "streak-7", name: "On Fire", description: "Keep a 7-day streak" },
+  { id: "visualizer", name: "Code Detective", description: "Watch your code run 10 times" },
+  { id: "world-2", name: "Loop Master", description: "Finish every level in World 2" },
+  { id: "perfect", name: "Perfectionist", description: "Get 3 stars on 10 challenges" },
+];

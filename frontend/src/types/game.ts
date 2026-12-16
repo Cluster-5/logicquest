@@ -35,3 +35,11 @@ export interface World {
   title: string;    // "Loops"
   levels: Level[];
 }
+
+// A badge a student can earn
+export interface Achievement {
+  id: string;
+  name: string;          // "Bug Hunter"
+  description: string;   // how to earn it
+  earnedOn?: string;     // "2026-12-07" (ISO date); missing = not earned yet
+}
