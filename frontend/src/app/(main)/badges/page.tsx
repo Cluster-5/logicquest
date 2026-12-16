@@ -13,6 +13,7 @@ function formatDate(iso: string) {
 }
 
 export default function BadgesPage() {
+ // throw new Error("Test error"); // TEST ONLY
   const earned = mockAchievements.filter((a) => a.earnedOn);
   const locked = mockAchievements.filter((a) => !a.earnedOn);
 
