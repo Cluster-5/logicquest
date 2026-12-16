@@ -8,7 +8,8 @@ import { CurrentQuestionCard } from "@/components/map/CurrentQuestionCard";
 import { getLevelInfo, XP_PER_LEVEL } from "@/lib/levels";
 import { mockUser, mockWorlds } from "@/data/mock-game";
 
-export default function DashboardPage() {
+export default  function DashboardPage() {
+  // await new Promise((resolve) => setTimeout(resolve, 2000));
   const user = mockUser;
   const world = mockWorlds[0];
   const level = world.levels[0];

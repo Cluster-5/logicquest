@@ -2,6 +2,7 @@ import { PracticeList } from "@/components/practice/PracticeList";
 import { mockPracticeList } from "@/data/mock-challenges";
 
 export default function PracticePage() {
+  //await new Promise((resolve) => setTimeout(resolve, 2000));
   return (
     <main className="mx-auto max-w-5xl space-y-6 p-4 md:p-8">
       <div>

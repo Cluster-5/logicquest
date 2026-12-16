@@ -2,10 +2,11 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Map as MapIcon, Code, Award, User } from "lucide-react";
+import { House, Map as MapIcon, Code, Award, User } from "lucide-react";
 import { cn } from "@/lib/cn";
 
 const navItems = [
+  { href: "/", label: "Home", icon: House },
   { href: "/map", label: "Map", icon: MapIcon },
   { href: "/practice", label: "Practice", icon: Code },
   { href: "/badges", label: "Badges", icon: Award },
@@ -24,7 +25,7 @@ export function BottomNav() {
         "md:inset-x-auto md:left-0 md:top-16 md:w-56 md:border-r-2 md:border-t-0"
       )}
     >
-      <ul className="grid grid-cols-4 divide-x-2 divide-ink md:grid-cols-1 md:gap-2 md:divide-x-0 md:p-3">
+      <ul className="grid grid-cols-5 divide-x-2 divide-ink md:grid-cols-1 md:gap-2 md:divide-x-0 md:p-3">
         {navItems.map((item) => {
           const isActive =
             pathname === item.href || pathname.startsWith(item.href + "/");

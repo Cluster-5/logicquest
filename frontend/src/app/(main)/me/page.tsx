@@ -7,6 +7,7 @@ import { getLevelInfo, XP_PER_LEVEL } from "@/lib/levels";
 import { mockAchievements, mockUser, mockWorlds } from "@/data/mock-game";
 
 export default function MePage() {
+  // await new Promise((resolve) => setTimeout(resolve, 2000));
   const user = mockUser;
 
   // Every question on every level, in one flat list

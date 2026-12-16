@@ -4,6 +4,7 @@ import { CurrentQuestionCard } from "@/components/map/CurrentQuestionCard";
 import { mockWorlds } from "@/data/mock-game";
 
 export default function MapPage() {
+  // await new Promise((resolve) => setTimeout(resolve, 2000));
   const world = mockWorlds[0];
   const level = world.levels[0];
   const current = level.nodes.find((n) => n.status === "current");

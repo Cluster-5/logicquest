@@ -12,7 +12,8 @@ function formatDate(iso: string) {
   });
 }
 
-export default function BadgesPage() {
+export default  function BadgesPage() {
+  // await new Promise((resolve) => setTimeout(resolve, 2000));
  // throw new Error("Test error"); // TEST ONLY
   const earned = mockAchievements.filter((a) => a.earnedOn);
   const locked = mockAchievements.filter((a) => !a.earnedOn);
