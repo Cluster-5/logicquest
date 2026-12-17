@@ -224,7 +224,7 @@ Design tokens are defined once in `src/app/globals.css` (`@theme`) and become Ta
 
 **Fonts:** Space Grotesk (UI) and JetBrains Mono (code), loaded with `next/font`. The Monaco editor uses Consolas/monospace for accurate cursor positioning.
 
-**Responsive:** mobile-first. Unprefixed classes = phones; `sm:` 640px+, `md:` 768px+ (sidebar navigation appears), `lg:` 1024px+ (two-column layouts). Layouts checked at 360px, 375px and 440px widths.
+**Responsive:** LogicQuest targets desktop browsers; the layout still adapts to narrow windows. Tailwind breakpoints: unprefixed classes = narrow screens; `sm:` 640px+, `md:` 768px+ (sidebar navigation appears), `lg:` 1024px+ (two-column layouts).
 
 **Accessibility basics in place:** icon-only controls have `aria-label`s, decorative icons are `aria-hidden`, changing content (hints, step explanations, run output) uses `aria-live`, the current nav item and step use `aria-current`, filter chips use `aria-pressed`, and links/buttons show a focus ring for keyboard users.
 
@@ -308,7 +308,6 @@ The files in `src/types/` describe **exactly what data the screens need**. The b
 - [ ] Visualizer keyboard shortcuts and auto-play
 - [ ] Error screen inside `(main)` that keeps the navigation visible
 - [ ] Check loading skeletons once real data makes pages slow
-- [ ] Test on real phones
 - [ ] Accessibility and Lighthouse review
 
 ---
@@ -321,8 +320,7 @@ The files in `src/types/` describe **exactly what data the screens need**. The b
 - **`suppressHydrationWarning` on `<body>`:** browser extensions like Grammarly add attributes to `<body>` and trigger a React warning. This only affects that one element's attributes.
 - **OneDrive:** if the project lives in a OneDrive folder, hot reload can miss changes. Fix with a hard refresh (`Ctrl + Shift + R`), or delete the `.next` folder and restart. Working outside OneDrive avoids this.
 - **Loading skeletons in dev mode:** with mock data, pages load almost instantly, so skeletons rarely show. Dev mode compiles pages on first visit and doesn't prefetch, so skeletons can look different there than in production.
-- **Phone testing in Chrome DevTools:** if the bars start moving when scrolling, the page is zoomed (check with `window.visualViewport.scale` in the Console). Turn phone mode on first, then reload with `Ctrl + Shift + R`. Avoid Ctrl + scroll and Shift + drag in phone mode.
-- **Real-phone testing:** opening the dev server from a phone on the same Wi-Fi needs port 3000 allowed through Windows Firewall. Not set up yet.
+
 
 ---
 
