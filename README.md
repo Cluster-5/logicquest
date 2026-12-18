@@ -25,7 +25,7 @@ LogicQuest is an interactive learning platform designed to improve programming a
 
 ## Organization
 
-TechNova0-7
+Cluster-5
 
 ## Project Status
 
